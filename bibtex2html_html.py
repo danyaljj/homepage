@@ -299,6 +299,8 @@ for x in bibtex_entries:
         venue = 'PhD thesis at ' + x['school']
     elif 'note' in x:
         venue = x['note']
+    else:
+        venue = ""
 
     if 'publisher' in x:
         venue += ' - ' + x['publisher']
@@ -307,7 +309,7 @@ for x in bibtex_entries:
         venue = venue.replace('\\CNFX{', '(').replace('}', ')')
 
     venue_escaped = html_module.escape(venue.strip())
-    is_preprint = 'arxiv preprint' in venue.lower() or 'biorxiv preprint' in venue.lower()
+    is_preprint = 'arxiv preprint' in venue.lower() or 'biorxiv preprint' in venue.lower() or  venue == ""
     venue_class = 'venue-preprint' if is_preprint else 'venue-conf'
     venue_html = f'<span class="{venue_class}">{venue_escaped}</span>'
 
