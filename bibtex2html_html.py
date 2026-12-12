@@ -299,6 +299,8 @@ for x in bibtex_entries:
         venue = 'PhD thesis at ' + x['school']
     elif 'note' in x:
         venue = x['note']
+    elif x.get('archiveprefix', '').lower() == 'arxiv' and 'eprint' in x:
+        venue = 'arXiv preprint arXiv:' + x['eprint']
     else:
         venue = ""
 
