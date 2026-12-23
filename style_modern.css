@@ -384,6 +384,12 @@ a:hover { text-decoration: underline; }
 .topic-grounding        { background: #fef9c3; }  /* golden pastel */
 .topic-training         { background: #fce7f3; }  /* rose pastel   */
 .topic-continual-learning { background: #d1fae5; }  /* mint pastel   */
+.topic-question-answering { background: #f3e8ff; }  /* purple pastel */
+.topic-generation       { background: #ffe4e6; }  /* pink pastel   */
+.topic-resource         { background: #f5f5f4; }  /* stone pastel  */
+.topic-efficiency       { background: #fef3c7; }  /* yellow pastel */
+.topic-uncertainty      { background: #e2e8f0; }  /* slate pastel  */
+.topic-theory           { background: #ecfeff; }  /* ice pastel    */
 
 
 .pub-link {

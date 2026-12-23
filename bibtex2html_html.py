@@ -154,6 +154,12 @@ TOPIC_LABELS = [
     'Grounding',
     'Model Training',
     'Continual Learning',
+    'Question Answering',
+    'Generation',
+    'Resource',
+    'Efficiency',
+    'Uncertainty',
+    'Theory',
 ]
 
 TOPIC_SLUG = {
@@ -172,6 +178,12 @@ TOPIC_SLUG = {
     'Grounding':          'grounding',
     'Model Training':     'training',
     'Continual Learning':  'continual-learning',
+    'Question Answering': 'question-answering',
+    'Generation':         'generation',
+    'Resource':           'resource',
+    'Efficiency':         'efficiency',
+    'Uncertainty':        'uncertainty',
+    'Theory':             'theory',
 }
 
 # Maps old/alternative bib tag values to canonical labels
